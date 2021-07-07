@@ -17,3 +17,7 @@ With the new and improved features in Grandnode 2, developers will be able to of
 
 ### WHY CONTRIBUTE
 By contributing to the Grandnode 2 open source project, you will:
+* define the future of what the new and improved platform looks like
+* boost your existing skills and build new ones in the rapidly evolving eCommerce space
+* be ready with strong knowledge of the platform when it comes out
+* differentiate yourself as a developer with deep platform expertise
