@@ -51,6 +51,6 @@ Enable the service and restart the GrandNode
 sudo systemctl enable grandnode.service
 sudo systemctl start grandnode.service
 
-Feel free to visit our detailed guide about GrandNode 2.0 installation.
+Feel free to visit our detailed guide about [Grandnode 2 installation](https://grandnode.com/how-to-install-grandnode-on-linux-ubuntu-1604/?utm_source=github&utm_medium=link&utm_campaign=readme).
 
-Install GrandNode 2.0 with one click on DigitalOcean
+Install GrandNode 2.0 with one click on [DigitalOcean](https://marketplace.digitalocean.com/apps/grandnode?refcode=8eafb78fb6ae)
