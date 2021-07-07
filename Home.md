@@ -1,6 +1,6 @@
 Welcome to the Grandnode 2 repository
 
-WHAT IS GRANDNODE 2
+### WHAT IS GRANDNODE 2
 
 Grandnode 2 is an open source, headless, multi-tenant eCommerce platform built with .NET Core, MongoDB, AWS DocumentDB, Azure CosmosDB (non-relational databases), Vue.js.
 
@@ -15,5 +15,5 @@ Our main goal to achieve, was to create a highly functional and the fastest e-co
 
 With the new and improved features in Grandnode 2, developers will be able to offer more functionality to store owners and grow with the platform.
 
-WHY CONTRIBUTE
+### WHY CONTRIBUTE
 By contributing to the Grandnode 2 open source project, you will:
